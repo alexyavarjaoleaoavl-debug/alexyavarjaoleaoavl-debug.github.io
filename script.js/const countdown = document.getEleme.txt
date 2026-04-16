@@ -1,0 +1,11 @@
+const countdown = document.getElementById("countdown");
+const weddingDate = new Date("Nov 28, 2026 00:00:00").getTime();
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const distance = weddingDate - now;
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+  countdown.innerHTML = days + " dias para o grande dia 💍";
+}, 1000);
